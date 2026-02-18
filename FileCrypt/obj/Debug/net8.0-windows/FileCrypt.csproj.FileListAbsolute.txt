@@ -1,0 +1,16 @@
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.csproj.GenerateResource.cache
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.AssemblyInfoInputs.cache
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.AssemblyInfo.cs
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.csproj.CoreCompileInputs.cache
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\bin\Debug\net8.0-windows\FileCrypt.exe
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\bin\Debug\net8.0-windows\FileCrypt.deps.json
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\bin\Debug\net8.0-windows\FileCrypt.runtimeconfig.json
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\bin\Debug\net8.0-windows\FileCrypt.dll
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\bin\Debug\net8.0-windows\FileCrypt.pdb
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.Form1.resources
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.dll
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\refint\FileCrypt.dll
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.pdb
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\FileCrypt.genruntimeconfig.cache
+C:\Users\rkpra\Desktop\TinyProj\FileCrypt\FileCrypt\obj\Debug\net8.0-windows\ref\FileCrypt.dll

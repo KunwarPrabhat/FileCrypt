@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|c:\\users\\rkpra\\desktop\\tinyproj\\filecrypt\\filecrypt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|solutionrelative:filecrypt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|c:\\users\\rkpra\\desktop\\tinyproj\\filecrypt\\filecrypt\\folderlockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|solutionrelative:filecrypt\\folderlockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|c:\\users\\rkpra\\desktop\\tinyproj\\filecrypt\\filecrypt\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|solutionrelative:filecrypt\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\filecrypt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|solutionrelative:filecrypt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|c:\\users\\rkpra\\desktop\\tinyproj\\filecrypt\\filecrypt\\aesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8BD0F6-26AF-4812-814A-76FE2FDF3623}|FileCrypt\\FileCrypt.csproj|solutionrelative:filecrypt\\aesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FolderLockService.cs",
+              "DocumentMoniker": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\FolderLockService.cs",
+              "RelativeDocumentMoniker": "FileCrypt\\FolderLockService.cs",
+              "ToolTip": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\FolderLockService.cs",
+              "RelativeToolTip": "FileCrypt\\FolderLockService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:26:13.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "FileCrypt\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.Designer.cs",
+              "RelativeToolTip": "FileCrypt\\Form1.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAqwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:02:41.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AesService.cs",
+              "DocumentMoniker": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\AesService.cs",
+              "RelativeDocumentMoniker": "FileCrypt\\AesService.cs",
+              "ToolTip": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\AesService.cs",
+              "RelativeToolTip": "FileCrypt\\AesService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAmwFIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:34:48.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.cs",
+              "RelativeDocumentMoniker": "FileCrypt\\Form1.cs",
+              "ToolTip": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.cs",
+              "RelativeToolTip": "FileCrypt\\Form1.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T13:53:35.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.cs",
+              "RelativeDocumentMoniker": "FileCrypt\\Form1.cs",
+              "ToolTip": "C:\\Users\\rkpra\\Desktop\\TinyProj\\FileCrypt\\FileCrypt\\Form1.cs [Design]",
+              "RelativeToolTip": "FileCrypt\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T13:50:09.829Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
